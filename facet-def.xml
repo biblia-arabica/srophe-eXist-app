@@ -1,5 +1,5 @@
 <facets xmlns="http://expath.org/ns/facet">
-    <facet-definition name="Biblical Parts">
+    <facet-definition name="Bible">
         <group-by>
             <sub-path>descendant::tei:relation[@ref="dc:subject" and @type="part"]/tei:desc</sub-path>
         </group-by>
